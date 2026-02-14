@@ -1,0 +1,65 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- 红色背景 -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M0,0h108v108h-108z"/>
+    
+    <!-- 金色圆形边框 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2.5"
+        android:pathData="M54,10a44,44 0,1 0,0 88a44,44 0,1 0,0 -88"/>
+    
+    <!-- 马头轮廓 - 简洁风格 -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M30,55 
+                         Q28,45 35,38 
+                         L40,32 L45,35 
+                         Q50,30 55,32 
+                         L60,30 L62,35 
+                         Q68,38 70,45 
+                         Q72,52 68,58 
+                         L65,62 L60,65 
+                         L55,68 L50,70 
+                         L45,68 L40,65 
+                         L35,62 L32,58 
+                         Z"/>
+    
+    <!-- 马耳朵 -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M38,38 L35,28 L42,34 Z
+                         M55,34 L58,26 L62,35 Z"/>
+    
+    <!-- 马鬃毛 -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M42,32 Q38,28 40,24 Q44,26 45,30
+                         M48,30 Q46,25 48,22 Q52,24 52,29
+                         M55,30 Q54,24 56,21 Q60,24 58,30"/>
+    
+    <!-- 马眼睛 -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M42,45 A3,3 0,1 1,42,51 A3,3 0,1 1,42,45"/>
+    
+    <!-- 马鼻子 -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M58,52 A2,2 0,1 1,58,56 A2,2 0,1 1,58,52"/>
+    
+    <!-- 马嘴 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D32F2F"
+        android:strokeWidth="1.5"
+        android:pathData="M52,58 Q56,60 60,58"/>
+    
+</vector>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">拜年访友</string>
+    <string name="title_home">首页</string>
+    <string name="title_camera">拍照</string>
+    <string name="title_network">关系网络</string>
+    <string name="title_settings">设置</string>
+    <string name="btn_take_photo">拍照</string>
+    <string name="btn_view_photos">查看照片</string>
+    <string name="btn_view_locations">查看位置</string>
+    <string name="btn_view_network">查看关系网络</string>
+    <string name="txt_welcome">欢迎使用拜年访友</string>
+    <string name="txt_no_photos">暂无照片记录</string>
+    <string name="txt_no_locations">暂无位置记录</string>
+    <string name="txt_no_relations">暂无关系记录</string>
+    <string name="dialog_title_save_photo">保存照片</string>
+    <string name="dialog_hint_relative_name">请输入亲戚姓名</string>
+    <string name="dialog_hint_location_name">请输入位置名称</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_cancel">取消</string>
+    <string name="permission_camera_rationale">需要相机权限才能拍照</string>
+    <string name="permission_location_rationale">需要位置权限才能记录位置</string>
+    <string name="error_camera_permission">相机权限被拒绝</string>
+    <string name="error_location_permission">位置权限被拒绝</string>
+    <string name="error_camera_failed">相机初始化失败</string>
+    <string name="error_location_failed">位置获取失败</string>
+    <string name="success_photo_saved">照片保存成功</string>
+    <string name="success_location_saved">位置保存成功</string>
+</resources>
