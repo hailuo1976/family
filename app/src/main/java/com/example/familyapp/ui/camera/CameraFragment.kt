@@ -103,7 +103,7 @@ class CameraFragment : Fragment() {
         
         tvLocationInfo = root.findViewById(R.id.tv_location_info)
         tvRelativeInfo = root.findViewById(R.id.tv_relative_info)
-        val btnCapture = root.findViewById<FloatingActionButton>(R.id.btn_capture)
+        val btnCapture = root.findViewById<TextView>(R.id.btn_capture)
         val btnSelectRelative = root.findViewById<TextView>(R.id.btn_select_relative)
         
         btnCapture.setOnClickListener {

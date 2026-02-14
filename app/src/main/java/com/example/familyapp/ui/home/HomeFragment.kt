@@ -101,10 +101,10 @@ class HomeFragment : Fragment() {
     }
     
     private fun setupClickListeners(root: View) {
-        val btnTakePhoto = root.findViewById<Button>(R.id.btn_take_photo)
-        val btnViewPhotos = root.findViewById<Button>(R.id.btn_view_photos)
-        val btnViewLocations = root.findViewById<Button>(R.id.btn_view_locations)
-        val btnViewNetwork = root.findViewById<Button>(R.id.btn_view_network)
+        val btnTakePhoto = root.findViewById<LinearLayout>(R.id.btn_take_photo)
+        val btnViewPhotos = root.findViewById<LinearLayout>(R.id.btn_view_photos)
+        val btnViewLocations = root.findViewById<LinearLayout>(R.id.btn_view_locations)
+        val btnViewNetwork = root.findViewById<LinearLayout>(R.id.btn_view_network)
         
         btnTakePhoto.setOnClickListener {
             showPhotoOptions()
@@ -1069,8 +1069,8 @@ class HomeFragment : Fragment() {
         val photoLocations = com.example.familyapp.ui.camera.CameraFragment.getPhotoLocations(requireContext())
         val relatives = com.example.familyapp.utils.RelativeManager.getRelatives(requireContext())
         
-        tvPhotoCount.text = "${photoLocations.size} 张"
-        tvLocationCount.text = "${photoLocations.count { it.latitude != 0.0 && it.longitude != 0.0 }} 个"
-        tvNetworkCount.text = "${relatives.size} 位"
+        tvPhotoCount.text = "${photoLocations.size}"
+        tvLocationCount.text = "${photoLocations.count { it.latitude != 0.0 && it.longitude != 0.0 }}"
+        tvNetworkCount.text = "${relatives.size}"
     }
 }

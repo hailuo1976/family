@@ -34,7 +34,7 @@ class NetworkFragment : Fragment(), LocationListener {
     private lateinit var switchMonitor: SwitchMaterial
     private lateinit var tvNearbyInfo: TextView
     private lateinit var layoutRefreshRate: LinearLayout
-    private lateinit var btnRefreshRate: Button
+    private lateinit var btnRefreshRate: TextView
     private lateinit var locationManager: LocationManager
     private var isMonitoring = false
     private var currentLat: Double = 0.0
@@ -59,7 +59,7 @@ class NetworkFragment : Fragment(), LocationListener {
         this.layoutRefreshRate = root.findViewById(R.id.layout_refresh_rate)
         this.btnRefreshRate = root.findViewById(R.id.btn_refresh_rate)
         
-        val btnAddRelative = root.findViewById<Button>(R.id.btn_add_relative)
+        val btnAddRelative = root.findViewById<TextView>(R.id.btn_add_relative)
         
         btnAddRelative.setOnClickListener {
             showAddRelativeDialog()
